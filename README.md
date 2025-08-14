@@ -188,21 +188,4 @@ docker run -p 3000:3000 l3agi-xagent
 4. Run tests to ensure functionality
 5. Submit a pull request
 
-## 📄 License
-
-MIT License - see LICENSE file for details
-
-## 📞 Support
-
-For questions or issues:
-- Create an issue in the GitHub repository
-- Review the documentation in the app's Documentation tab
-- Check the test results for debugging information
-
----
-
-**Project Status**: ✅ Complete - Ready for Production
-
-**Deadline**: Met within 24-hour requirement
-
-**Next Steps**: Deploy to production environment and monitor performance metrics
+Link of website hosting : https://l3-agi-x-agent.vercel.app/
